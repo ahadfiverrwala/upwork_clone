@@ -1,0 +1,25 @@
+[17-Apr-2025 08:34:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'm a hardworker and itelligent', '100000', '2025-04-17', 'Development')' at line 2 in /home/customer/www/rsoa116.rehan.school/public_html/upwork/post_job.php:18
+Stack trace:
+#0 /home/customer/www/rsoa116.rehan.school/public_html/upwork/post_job.php(18): mysqli->query('INSERT INTO job...')
+#1 {main}
+  thrown in /home/customer/www/rsoa116.rehan.school/public_html/upwork/post_job.php on line 18
+[17-Apr-2025 08:45:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'm hardworker and itelligent', '50000', '2025-04-17', 'Writing')' at line 2 in /home/customer/www/rsoa116.rehan.school/public_html/upwork/post_job.php:18
+Stack trace:
+#0 /home/customer/www/rsoa116.rehan.school/public_html/upwork/post_job.php(18): mysqli->query('INSERT INTO job...')
+#1 {main}
+  thrown in /home/customer/www/rsoa116.rehan.school/public_html/upwork/post_job.php on line 18
+[17-Apr-2025 08:45:31 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'm hardworker and itelligent', '50000', '2025-04-17', 'Writing')' at line 2 in /home/customer/www/rsoa116.rehan.school/public_html/upwork/post_job.php:18
+Stack trace:
+#0 /home/customer/www/rsoa116.rehan.school/public_html/upwork/post_job.php(18): mysqli->query('INSERT INTO job...')
+#1 {main}
+  thrown in /home/customer/www/rsoa116.rehan.school/public_html/upwork/post_job.php on line 18
+[17-Apr-2025 08:46:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'm a hardworker and itelligent', '50000', '2025-04-17', 'Writing')' at line 2 in /home/customer/www/rsoa116.rehan.school/public_html/upwork/post_job.php:18
+Stack trace:
+#0 /home/customer/www/rsoa116.rehan.school/public_html/upwork/post_job.php(18): mysqli->query('INSERT INTO job...')
+#1 {main}
+  thrown in /home/customer/www/rsoa116.rehan.school/public_html/upwork/post_job.php on line 18
+[17-Apr-2025 09:11:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'm a hardworker and itelligent', '50000', '2025-04-17', 'Writing')' at line 2 in /home/customer/www/rsoa116.rehan.school/public_html/upwork/post_job.php:18
+Stack trace:
+#0 /home/customer/www/rsoa116.rehan.school/public_html/upwork/post_job.php(18): mysqli->query('INSERT INTO job...')
+#1 {main}
+  thrown in /home/customer/www/rsoa116.rehan.school/public_html/upwork/post_job.php on line 18
